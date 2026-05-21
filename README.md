@@ -1,2 +1,3 @@
-# my-apk-download
-Download page for my Android APK
+# My APK Download
+
+This repository contains the APK release of my Android app.
